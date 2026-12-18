@@ -294,7 +294,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();  // "Čára" -> "cara"
 /* Where the data lives: the Apps Script web app URL (ends in /exec). Empty = demo mode with sample data. */
-const API_URL = 'https://script.google.com/macros/s/AKfycbw6_G_R2w2PDFwfgdcQtGQBL35YQ1olow-TVbqBPrn0ZIil7nakVEhiURXQi02KbtE7/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbxxsL-nqrauO6U2l2rkLa50Vz5Wod7_iRouEmx_sEGe1VH2IFT404jqqmj4D-b4hY4U/exec';
 const gas = typeof google !== 'undefined' && google.script && google.script.run;   // page served by Apps Script itself
 const live = !!(gas || API_URL);
 const phone = matchMedia('(max-width:859px)');
